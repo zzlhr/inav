@@ -22,10 +22,10 @@
 
 #define USBD_PRODUCT_STRING     "IFLIGHT_2RAW_H743"
 
-#define LED0                    PE3
-#define LED1                    PE4
+#define LED0                    PE4
+#define LED1                    PE5
 
-#define BEEPER                  PC9
+#define BEEPER                  PE3
 #define BEEPER_INVERTED
 
 // SPI Buses
@@ -44,7 +44,7 @@
 #define USE_SPI_DEVICE_3
 #define SPI3_SCK_PIN            PC10
 #define SPI3_MISO_PIN           PC11
-#define SPI3_MOSI_PIN           PC12
+#define SPI3_MOSI_PIN           PB2
 
 // I2C
 #define USE_I2C
@@ -57,10 +57,10 @@
 #define I2C2_SDA                PB11
 
 // Gyro
-#define USE_IMU_ICM42605
-#define IMU_ICM42605_ALIGN      CW0_DEG
-#define ICM42605_SPI_BUS        BUS_SPI1
-#define ICM42605_CS_PIN         PC15
+#define USE_IMU_ICM42688
+#define IMU_ICM42688_ALIGN      CW0_DEG
+#define ICM42688_SPI_BUS        BUS_SPI1
+#define ICM42688_CS_PIN         PA4
 
 // OSD
 // #define USE_MAX7456
@@ -68,16 +68,16 @@
 // #define MAX7456_CS_PIN          PB12
 
 #define USE_BARO
-#define BARO_I2C_BUS            BUS_I2C2
+#define BARO_I2C_BUS            BUS_I2C1
 #define USE_BARO_ALL
 
-#define USE_MAG
-#define MAG_I2C_BUS             BUS_I2C1
-#define USE_MAG_ALL
+// USE_MAG
+//#define MAG_I2C_BUS             BUS_I2C2
+//#define USE_MAG_ALL
 
-#define TEMPERATURE_I2C_BUS     BUS_I2C1
-#define PITOT_I2C_BUS           BUS_I2C1
-#define RANGEFINDER_I2C_BUS     BUS_I2C1
+//#define TEMPERATURE_I2C_BUS     BUS_I2C1
+//#define PITOT_I2C_BUS           BUS_I2C1
+//#define RANGEFINDER_I2C_BUS     BUS_I2C1
 
 // *************** UART *****************************
 #define USE_VCP
@@ -95,8 +95,12 @@
 #define UART3_RX_PIN            PD9
 
 #define USE_UART4
-#define UART4_TX_PIN            PB9
-#define UART4_RX_PIN            PB8
+#define UART4_TX_PIN            PD1
+#define UART4_RX_PIN            PD0
+
+#define USE_UART5
+#define UART5_TX_PIN            PC12
+#define UART5_RX_PIN            PD2
 
 #define USE_UART6
 #define UART6_TX_PIN            PC6
