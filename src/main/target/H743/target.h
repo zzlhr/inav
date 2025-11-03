@@ -35,9 +35,14 @@
 #define BEEPER_PWM_FREQUENCY    2500
 
 // *************** SPI: Gyro & ACC & OSD **********************
+#define USE_ACCGYRO_BMI270
+#define USE_GYRO_SPI_ICM42688P
+#define USE_ACC_SPI_ICM42688P
+
 #define USE_SPI
 #define USE_SPI_DEVICE_1
 #define USE_SPI_DEVICE_2
+#define USE_SPI_DEVICE_4
 
 #define SPI1_SCK_PIN        PA5
 #define SPI1_MISO_PIN   	PA6
@@ -46,6 +51,12 @@
 #define SPI2_SCK_PIN        PB13
 #define SPI2_MISO_PIN   	PB14
 #define SPI2_MOSI_PIN   	PB15
+
+
+#define SPI4_SCK_PIN        PE12
+#define SPI4_MISO_PIN   	PE13
+#define SPI4_MOSI_PIN   	PE14
+
 
 #define USE_MAX7456
 #define MAX7456_SPI_BUS         BUS_SPI2
@@ -60,7 +71,7 @@
 #define IMU1_CS_PIN           PA4
 
 #define IMU2_ALIGN        CW0_DEG
-#define IMU2_SPI_BUS          BUS_SPI1
+#define IMU2_SPI_BUS          BUS_SPI4
 #define IMU2_CS_PIN           PE11
 
 // *************** UART *****************************
